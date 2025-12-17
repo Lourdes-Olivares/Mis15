@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invitación a Mis 15 Años</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lovers+Quarrel&family=Pinyon+Script&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .lovers-quarrel-regular {
+  font-family: "Lovers Quarrel", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.pinyon-script-regular {
+  font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+  body {
+    font-family: Arial, sans-serif;
+    background: #fff7fb;
+    color: #333;
+    text-align: center;
+    padding-bottom: 0;
+
+    background-image: url("light_pink.png");
+  	background-repeat: repeat;
+  	background-size: 300px; /* ajustá según el tamaño que prefieras */
+  	background-color: #f8dce8; /* respaldo rosa claro */
+
+  }
+
+  .container {
+    max-width: 480px;
+    margin: auto;
+    padding: 0;
+  }
+
+  /* Guarda floral */
+  .guarda {
+    width: 100%;
+    margin:none;
+    padding: none;
+  }
+
+  /* Texto MIS */
+  .mis {
+    font-size: 4rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin: 1rem 0;
+    color: #d63384;
+  }
+
+  /* Corona con número */
+  .corona {
+    width: 70%;
+    max-width: 260px;
+    margin: 1rem auto;
+    position: relative;
+  }
+
+  .numero {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 8rem;
+    font-weight: bold;
+    color: #d63384;
+  }
+
+  /* Nombre */
+  .nombre {
+    font-size: 5rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    color: #b30059;
+  }
+
+  /* Frase */
+  .frase {
+    font-size: 3rem;
+    margin: 1rem 0;
+    padding: 0 1rem;
+    color: #b30059;
+  }
+
+  /* Fecha y hora */
+  .fecha {
+  	display: flex;
+  justify-content: center;
+
+    font-size: 3rem;
+    margin: 1rem 0;
+    color: #b30059;
+    margin-bottom: 0;
+  }
+  .fecha2 {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    color: #b30059;
+    margin-top:0;
+  }
+
+  /* Contador */
+  .contador {
+    margin: 0.5 rem 0;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #d63384;
+  }
+
+  /* Botón ubicación */
+  .btn-ubicacion {
+  	display: flex;
+  	justify-content: center;
+
+    align-items: justify-content;      /* ✅ centra verticalmente */
+    gap: 8px; 
+    
+    margin-top: 1rem;
+    padding: 0.8rem 1.4rem;
+    background: #d63384;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+   
+	}
+  .btn-ubicacion:hover {
+    background: #b30059;
+  }
+
+ .cumples {
+  width: 100%;
+  max-width: 480px;
+  margin: 1.5rem auto;
+  display: flex;
+  justify-content: center;
+}
+
+.cumples .video-wrapper {
+  width: 50%;              /* ✅ Aquí reducimos al 50% */
+  position: relative;
+  padding-bottom: 28.125%; /* ✅ 50% de 56.25% (mantiene proporción 16:9) */
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.cumples .video-wrapper video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.audio-section {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.audio-text {
+  font-size: 1rem;
+  color: #b30059;
+  margin-bottom: 0.8rem;
+}
+
+.audio-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.audio-controls button {
+  background: #d63384;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.audio-controls button:hover {
+  background: #b30059;
+}
+
+.bordeTd{border-top:1px solid #b30059;border-bottom:1px solid #b30059; border-right:none;border-left:none ; vertical-align: middle;}
+
+.asistencia {
+  	display: flex;
+  justify-content: center;
+
+    font-size: 2rem;
+    margin: 1rem 0;
+    color: #b30059;
+    margin-bottom: 0;
+  }
+
+
+  .Ubicacion {
+    width: 10%;
+    padding: none;
+    margin: none;
+    /*position: relative;*/
+  }
+
+.btn-whatsapp {
+  	display: flex;
+  	justify-content: center;
+
+    align-items: justify-content;      /* ✅ centra verticalmente */
+    gap: 8px; 
+    
+    margin-top: 1rem;
+    padding: 0.8rem 1.4rem;
+    background: #d63384;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+   
+	}
+
+.Whatsapp {
+    width: 10%;
+    padding: none;
+    margin: none;
+    /*position: relative;*/
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Guarda floral superior -->
+  <img class="guarda" src="flores2.png" alt="Guarda floral">
+
+  <!-- MIS -->
+  <div class="pinyon-script-regular mis">Mis</div>
+
+  <!-- Corona con número -->
+  <div class="lovers-quarrel-regular corona">
+    <img src="coronilla2.png" alt="Corona floral" style="width:100%;">
+    <div class="numero">15</div>
+  </div>
+
+  <!-- Nombre -->
+  <div class="pinyon-script-regular nombre">Lourdes</div>
+
+  <!-- Guarda floral inferior -->
+  <img class="guarda" src="flores_up2.png" alt="Guarda floral">
+
+  <div class="cumples">
+  <div class="video-wrapper">
+    <video autoplay muted loop>
+      <source src="cumples.mp4" type="video/mp4">
+      Tu navegador no soporta video HTML5.
+    </video>
+  </div>
+  </div>
+
+
+  <div class="audio-section">
+ <!-- <p class="audio-text">Tocá el botón para reproducir el audio</p>-->
+
+  <audio id="audioPlayer">
+    <source src="Sia_Snowman.mp3" type="audio/mp3">
+  </audio>
+
+  <div class="audio-controls">
+    <button id="btnPlay">▶ Reproducir</button>
+    <button id="btnStop" style="display:none;">■ Detener</button>
+  </div>
+</div>
+
+
+
+  <!-- Frase -->
+  <div class="lovers-quarrel-regular frase">
+    "La verdadera alegría está en compartir los momentos más especiales. Mi corazón está lleno de emoción, y quiero vivir la noche de mis 15 años contigo."
+  </div>
+
+  <!-- Fecha y hora -->
+  <div class="fecha">
+  	<table>
+  		<tr>
+    		<td class="bordeTd fecha2">&nbsp;21h&nbsp;</td><td>&nbsp;17&nbsp;</td><td class="bordeTd fecha2">Enero</td>
+		</tr>
+ 	</table>
+  </div>
+
+  <!-- Contador regresivo -->
+  <div class="contador" id="contador">
+    Cargando contador...
+  </div>
+
+<br/>
+
+  <div class="fecha2">
+  	<p>Calle 11 pasando Alfonso XII</p> 
+     <p>900mts al Este</p>
+  </div>
+
+  <!-- Ubicación -->
+  <div class="asistencia">
+    <a class="btn-ubicacion" href="#" onclick="redirigirUbicacion(); return false;">
+     <img class="Ubicacion" src="ubicacion3.png">
+     Ver ubicación
+  </a>
+</div>
+
+<div class="asistencia">
+	<a class="btn-whatsapp"
+   href="https://wa.me/5492644474512?text=Hola%20quiero%20confirmar%20mi%20asistencia%20al%20cumpleaños.Mi%20nombre%20es:"
+   target="_blank">
+   Confirmar Asistencia Aqui
+   <img class="Whatsapp" src="whatsapp.png">
+</a>
+</div>
+
+<div class="lovers-quarrel-regular frase">
+    Vestir formal sport
+</div>
+  <!-- Guarda floral inferior -->
+  <img class="guarda" src="flores_up2.png" alt="Guarda floral">
+
+</div>
+
+<script>
+  // CONFIGURAR FECHA DEL EVENTO
+  const fechaEvento = new Date("January 17, 2026 21:00:00").getTime();
+
+  function actualizarContador() {
+    const ahora = new Date().getTime();
+    const diferencia = fechaEvento - ahora;
+
+    if (diferencia <= 0) {
+      document.getElementById("contador").innerHTML = "¡Hoy es el gran día!";
+      return;
+    }
+
+    const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+    const horas = Math.floor((diferencia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutos = Math.floor((diferencia % (1000 * 60 * 60)) / (1000 * 60));
+    const segundos = Math.floor((diferencia % (1000 * 60)) / 1000);
+
+    document.getElementById("contador").innerHTML =
+      dias + "d " + horas + "h " + minutos + "m " + segundos + "s";
+  }
+
+  setInterval(actualizarContador, 1000);
+</script>
+
+
+<script>
+  const audio = document.getElementById("audioPlayer");
+  const btnPlay = document.getElementById("btnPlay");
+  const btnStop = document.getElementById("btnStop");
+
+  btnPlay.addEventListener("click", () => {
+    audio.play();
+    btnPlay.style.display = "none";
+    btnStop.style.display = "inline-block";
+  });
+
+  btnStop.addEventListener("click", () => {
+    audio.pause();
+    audio.currentTime = 0;
+    btnStop.style.display = "none";
+    btnPlay.style.display = "inline-block";
+  });
+
+  // Si el audio termina solo, vuelve a mostrar "Reproducir"
+  audio.addEventListener("ended", () => {
+    btnStop.style.display = "none";
+    btnPlay.style.display = "inline-block";
+  });
+</script>
+
+<script>
+  function redirigirUbicacion() {
+    const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+    const enlaceMovil = "https://maps.app.goo.gl/91tqupLBujdGPuRL7";
+    const enlaceWeb = "https://www.google.com/maps?q=-31.671174,-68.511350";
+
+    window.open(isMobile ? enlaceMovil : enlaceWeb, "_blank");
+  }
+</script>
+
+</body>
+</html>
